@@ -1,0 +1,55 @@
+name: Сообщить об ошибке
+description: Игра зависла, вылетела или ведёт себя неожиданно.
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: "Проверь, нет ли похожей темы. Не указывай личные данные и не раскрывай сюжет в заголовке."
+  - type: input
+    id: version
+    attributes:
+      label: Версия игры
+      description: Если номер неизвестен, укажи, откуда и когда ты скачал игру.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Где ты играешь?
+      options:
+        - Windows
+        - Android
+        - Другая система
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и версия системы
+      description: Укажи модель телефона или видеокарту компьютера, если знаешь.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+      placeholder: |
+        1. В какой части города ты был?
+        2. Что сделал?
+        3. В какой момент появилась проблема?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Что произошло и чего ты ожидал?
+      description: Можно приложить кадр с экрана без личных данных.
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Как часто это происходит?
+      options:
+        - Один раз
+        - Иногда
+        - Каждый раз
+        - Пока не знаю

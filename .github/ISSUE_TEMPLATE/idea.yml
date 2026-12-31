@@ -1,0 +1,21 @@
+name: Предложить идею
+description: Расскажи, что можно улучшить в игре.
+title: "[Идея] "
+body:
+  - type: markdown
+    attributes:
+      value: "Не раскрывай сюжет в заголовке. Перед спойлерами предупреди читателей."
+  - type: textarea
+    id: moment
+    attributes:
+      label: Когда появилась идея?
+      description: Опиши ситуацию в игре.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Что ты предлагаешь изменить?
+      description: Как это повлияет на прохождение?
+    validations:
+      required: true
