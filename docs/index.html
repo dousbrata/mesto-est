@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<meta name="referrer" content="no-referrer">
+<title>Место есть! — зимнее приключение в Улан-Удэ</title>
+<meta name="description" content="Один заказ, санки и лишний стул. Зимняя история из Улан-Удэ для Windows и Android от dousbrata. Трейлер и кадры игры.">
+<style>
+:root{color-scheme:dark;--night:#0b1525;--light:#fff9ed;--amber:#ffd17b;--muted:#b3c4d9;--line:#ffffff20;--w:min(86%,1400px);font:17px/1.6 "Segoe UI",system-ui,sans-serif;background:var(--night);color:var(--light)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body,h1,h2,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+button{color:inherit;border:0;padding:0;background:transparent;font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:5px}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{width:var(--w);margin:auto}
+header{position:absolute;z-index:5;inset:0 0 auto;background:linear-gradient(#071225c9,transparent)}
+header .wrap,nav,.brand,.inline,footer .wrap,.footnav,.watch,.spec,.tag,.counter,.controls,.minihead{display:flex;align-items:center}
+header .wrap,footer .wrap,.controls,.minihead{justify-content:space-between}
+header .wrap{height:80px}
+.brand{font-size:21px;letter-spacing:-.7px;font-weight:720;gap:12px}
+.brand svg{color:var(--amber);width:32px;height:32px}
+nav,.footnav{gap:clamp(20px,3vw,54px);font-size:15px;font-weight:600}
+nav a,.footnav a{transition:color .18s}
+nav a:hover,.footnav a:hover,.brand:hover,.inline:hover{color:var(--amber)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#081324}
+.scene,.sky{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.scene{height:100%;width:100%;object-fit:cover;object-position:center;left:19%;max-width:none;width:auto}
+.sky{background:linear-gradient(0deg,#0b1525,rgba(11,21,37,.55) 4%,transparent 19%),linear-gradient(90deg,#081324 0%,#081324 19%,#081324c9 30%,#08132467 43%,transparent 56%)}
+.sky:after{content:"";position:absolute;inset:0 50% 0 0;opacity:.5;background-image:radial-gradient(circle at 22% 20%,#fff 1px,transparent 1.5px),radial-gradient(circle at 80% 47%,#c2e6ff 1px,transparent 1.8px),radial-gradient(circle at 45% 88%,#fffa .8px,transparent 1.4px);background-size:259px 207px,397px 267px,206px 189px}
+.hero .wrap{display:flex;align-items:center;min-height:clamp(605px,46vw,880px);padding:94px 0 60px}
+.lead{position:relative;width:min(43%,570px)}
+.tag{font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.18em;text-transform:uppercase;gap:13px;color:var(--amber)}
+.tag:before{content:"";display:inline-block;width:29px;height:2px;background:currentColor}
+h1{width:min(92%,460px);margin:24px 0 23px}
+h1 svg{width:100%;filter:drop-shadow(0 5px 0 #02091455)}
+.lead p{max-width:430px;color:#f0f3f8;font-size:clamp(18px,1.4vw,23px);line-height:1.47;text-wrap:pretty}
+.watch{gap:12px;margin-top:30px;width:fit-content;font-size:17px;font-weight:700;line-height:1.1;padding:19px 24px;color:#152034;background:var(--amber);clip-path:polygon(0 5px,5px 5px,5px 0,calc(100% - 5px) 0,calc(100% - 5px) 5px,100% 5px,100% calc(100% - 5px),calc(100% - 5px) calc(100% - 5px),calc(100% - 5px) 100%,5px 100%,5px calc(100% - 5px),0 calc(100% - 5px));transition:background .18s,transform .18s}
+.watch:hover,.watch:focus-visible{background:#ffe5a7;transform:translateY(-2px);box-shadow:inset 0 0 0 4px white}
+.watch span{border-left:1px solid #1422364f;padding-left:14px;font-size:14px;font-weight:600}
+h2{font-size:clamp(30px,2.4vw,44px);line-height:1.15;letter-spacing:-.035em;text-wrap:balance}
+section[id]{scroll-margin-top:2rem}
+#frames{padding:28px 0 clamp(58px,6vw,104px)}
+.minihead{margin-bottom:24px}
+.minihead h2{font-size:clamp(25px,2vw,34px)}
+.minihead:after{content:"";height:1px;flex:auto;background:var(--line);margin-left:24px}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.2vw,21px)}
+.strip a{position:relative;display:block;border-radius:8px;transition:transform .18s;box-shadow:0 8px 26px #050e1d66}
+.strip img{border-radius:inherit;width:100%;aspect-ratio:16/9;object-fit:cover}
+.strip a:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #fffa;border-radius:inherit;opacity:.2}
+.strip a:hover:after,.strip a:focus-visible:after{opacity:1;box-shadow:inset 0 0 0 2px var(--amber)}
+.strip a:hover{transform:translateY(-4px)}
+.story{background:linear-gradient(115deg,#11233b,#101e32 65%,#102139);padding:clamp(60px,6vw,110px) 0}
+.story .wrap{display:grid;grid-template-columns:.94fr 1.18fr;gap:8%;align-items:center;max-width:1200px}
+.story img{width:100%;border-radius:12px;box-shadow:0 22px 40px #01061959}
+.story h2{margin:16px 0 24px}
+.story p{color:#d0ddee;margin-top:15px;line-height:1.65;text-wrap:pretty}
+#platforms{max-width:1200px;display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:65px 0 76px;align-items:center}
+#platforms p{margin:12px 0 0;color:var(--muted)}
+.spec{gap:22px;padding:20px 0;line-height:1.5}
+.spec+ .spec{border-top:1px solid var(--line)}
+.spec small{display:block;color:var(--muted);font-size:15px}
+.spec svg{color:var(--amber);width:32px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{padding:26px 0;font-size:15px;color:var(--muted);gap:24px}
+footer .inline{gap:7px;font-weight:600;color:var(--light)}
+footer svg{width:16px}
+dialog{background:transparent;color:inherit;width:min(94vw,1480px);max-width:100%;max-height:100dvh;border:0;padding:0;overflow:visible}
+dialog::backdrop{background:#050a14f7}
+dialog img{max-height:calc(100dvh - 156px);width:100%;object-fit:contain}
+.controls{margin:10px auto 0;gap:10px}
+.counter{gap:18px;font-size:16px}
+#position{font-variant-numeric:tabular-nums;color:var(--amber);white-space:nowrap}
+.controls button,#close{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#213048;font-size:23px}
+.controls button:hover,#close:hover{background:#3a4e6d}
+#close{margin:0 0 10px auto}
+html:has(dialog[open]){overflow:hidden}
+@media(min-width:1900px){.scene{left:calc(50% - 580px)}.sky{background:linear-gradient(0deg,var(--night),transparent 17%),linear-gradient(90deg,#081324 calc(50% - 580px),transparent calc(50% + 50px),transparent calc(50% + 690px),#081324 calc(50% + 1000px))}}
+@media(max-width:1100px){:root{--w:90%}.scene{left:calc(63% - 420px)}.sky{background:linear-gradient(0deg,#0b1525,transparent 14%),linear-gradient(90deg,#081324 0%,#081324ec 23%,#081324a8 42%,transparent 62%)}.lead{width:48%}.story .wrap{gap:5%;grid-template-columns:4fr 6fr}.strip{gap:10px}}
+@media(max-width:780px){
+:root{--w:89%;font-size:16px}
+header .wrap{height:65px}.brand{gap:7px;font-size:18px}.brand svg{width:25px}nav{gap:16px;font-size:14px}
+.hero .wrap{align-items:flex-start;min-height:0;padding:93px 0 0}
+.hero{padding-bottom:clamp(255px,61vw,400px)}
+.scene{top:auto;bottom:0;left:0;width:100%;height:auto;min-height:0}
+.sky{background:linear-gradient(0deg,#0b1525,transparent 9%,transparent 26%,#08132400 33%,#081324 54%)}
+.sky:after{right:0;bottom:40%}
+.lead{width:100%;text-align:center;display:flex;flex-direction:column;align-items:center}
+.tag{font-size:11px}.lead .tag:after{content:"";height:2px;width:29px;background:currentColor}
+h1{width:min(75vw,325px);margin:17px 0}
+.lead p{font-size:17px;max-width:400px}
+.watch{margin-top:22px;font-size:16px;padding:17px 19px}
+#frames{padding:16px 0 44px}
+.minihead{margin-bottom:17px}
+.strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.strip a:first-child{grid-column:span 2}
+.story{padding:46px 0}.story .wrap,#platforms{grid-template-columns:1fr;gap:28px}
+.story img{width:min(76%,350px);justify-self:center;order:2}
+#platforms{padding:46px 0;gap:14px}
+footer .wrap{flex-wrap:wrap;gap:12px;font-size:14px}
+.counter{gap:8px;font-size:14px;flex-direction:column;text-align:center}
+}
+@media(max-width:500px){
+nav{gap:18px;font-size:13px}nav a:nth-child(2){display:none}
+.scene{width:126%;max-width:none;left:-9%}
+.sky{background:linear-gradient(0deg,#0b1525,transparent 5%,transparent 24%,#081324 40%)}
+}
+@media(max-width:370px){.tag{letter-spacing:.1em}.brand{font-size:16px}nav{gap:10px}.hero{padding-bottom:215px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="dousbrata · В начало">
+      <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M13 0H19V5H23V9H27V13H32V19H27V23H23V27H19V32H13V27H9V23H5V19H0V13H5V9H9V5H13Z M16 7L7 16 16 25 25 16Z M16 12L20 16 16 20 12 16Z"/></svg>
+      dousbrata
+    </a>
+    <nav aria-label="Разделы страницы"><a href="#frames">Кадры</a><a href="#story">Об игре</a><a href="#platforms">Платформы</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Место есть!">
+  <img class="scene" src="media/winter.png" width="1920" height="1061" alt="Курьер с санками под новогодними огнями Улан-Удэ" fetchpriority="high">
+  <div class="sky"></div>
+  <div class="wrap">
+    <div class="lead">
+      <div class="tag">Сюжетное приключение</div>
+      <h1 aria-label="Место есть!"><svg viewBox="0 0 572 249" aria-hidden="true" fill="currentColor" fill-rule="evenodd">
+<path transform="translate(0 0)" d="M 0 0 L 34 0 65 67 96 0 130 0 124 10 124 99 131 110 92 110 99 99 99 38 66 108 62 108 28 38 28 100 35 110 0 110 7 100 7 10 Z"/>
+<path transform="translate(142 0)" d="M 0 0 L 84 0 84 28 69 16 32 16 32 47 60 47 71 40 71 69 60 62 32 62 32 94 70 94 87 80 84 110 0 110 7 100 7 10 Z"/>
+<path transform="translate(240 0)" d="M 94 0 L 94 34 74 16 45 16 30 31 30 79 45 94 75 94 95 75 95 102 78 110 31 110 5 84 5 26 31 0 77 0 87 5 Z"/>
+<path transform="translate(350 0)" d="M 0 0 L 102 0 102 31 86 16 64 16 64 99 72 110 30 110 38 99 38 16 16 16 0 31 Z"/>
+<path transform="translate(464 0)" d="M 31 0 L 79 0 105 26 105 84 79 110 31 110 5 84 5 26 Z M 44 16 L 31 29 31 81 44 94 66 94 79 81 79 29 66 16 Z"/>
+<path transform="translate(0 135)" d="M 0 0 L 84 0 84 28 69 16 32 16 32 47 60 47 71 40 71 69 60 62 32 62 32 94 70 94 87 80 84 110 0 110 7 100 7 10 Z"/>
+<path transform="translate(98 135)" d="M 94 0 L 94 34 74 16 45 16 30 31 30 79 45 94 75 94 95 75 95 102 78 110 31 110 5 84 5 26 31 0 77 0 87 5 Z"/>
+<path transform="translate(208 135)" d="M 0 0 L 102 0 102 31 86 16 64 16 64 99 72 110 30 110 38 99 38 16 16 16 0 31 Z"/>
+<path transform="translate(322 135)" d="M 0 0 L 40 0 32 11 32 40 76 40 96 60 96 90 76 110 0 110 7 99 7 10 Z M 32 56 L 32 94 61 94 71 84 71 66 61 56 Z"/>
+<path transform="translate(434 135)" d="M 0 0 L 28 0 21 73 7 73 Z M 14 82 L 28 96 14 110 0 96 Z"/>
+<g fill="#ffce76" transform="translate(485 160) scale(1.05)"><path transform="translate(-1566 -130)" d="M 1566 156 L 1592 130 1618 156 1603 171 1592 160 1598 154 1603 159 1606 156 1592 142 1578 156 1596 174 1631 139 1648 156 1635 169 1629 163 1636 156 1631 151 1596 186 1566 156 Z"/></g>
+</svg></h1>
+      <p>Доставь последний заказ в&nbsp;заснеженном Улан-Удэ и&nbsp;узнай, зачем на&nbsp;санках лишний стул.</p>
+      <a class="watch" href="https://youtu.be/yXcbK-SA8Mk" target="_blank" rel="noopener noreferrer" aria-label="Смотреть трейлер на YouTube, 30 секунд">
+        <svg width="16" height="17" viewBox="0 0 16 17" fill="currentColor" aria-hidden="true"><path d="M1 1L15 8.5 1 16Z"/></svg>
+        Смотреть трейлер <span>0:30</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="frames" class="wrap" aria-labelledby="galleryTitle">
+  <div class="minihead"><h2 id="galleryTitle">Кадры игры</h2></div>
+  <div class="strip">
+    <a href="media/01-city.png" aria-label="Открыть кадр · Улицы Улан-Удэ" data-caption="Улицы Улан-Удэ"><img src="media/01-city.png" alt="Заснеженные улицы Улан-Удэ вечером"></a>
+    <a href="media/02-egor.png" aria-label="Открыть кадр · Разговор с Егором" data-caption="Разговор с Егором"><img src="media/02-egor.png" alt="Курьер разговаривает с Егором в баре"></a>
+    <a href="media/03-sled.png" aria-label="Открыть кадр · Спуск к озеру" data-caption="Спуск к озеру"><img src="media/03-sled.png" alt="Спуск с горки к замёрзшему озеру"></a>
+    <a href="media/04-race.png" aria-label="Открыть кадр · Зимняя гонка" data-caption="Зимняя гонка"><img src="media/04-race.png" alt="Машины на старте гонки по зимнему городу"></a>
+    <a href="media/05-buuzy.png" aria-label="Открыть кадр · У депо" data-caption="У депо"><img src="media/05-buuzy.png" alt="Курьер с санками у вывески «Буузы + Депо»"></a>
+  </div>
+</section>
+<section class="story" id="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <img src="media/cover.png" alt="Обложка игры «Место есть!»" width="630" height="500" loading="lazy" style="height:auto">
+    <div>
+      <div class="tag">Об игре</div>
+      <h2 id="storyTitle">Один заказ, санки и&nbsp;лишний стул</h2>
+      <p>Ты выходишь из последнего автобуса в заснеженном Улан-Удэ. До конца смены остался один заказ — коробка со штативом. У остановки тебя ждёт Сергей. Он притащил санки и зачем-то поставил на них стул.</p>
+      <p>Казалось бы, отвези коробку и иди домой. Только Сергей потерял ключ от кладовки, у каждого встречного своя просьба, а с горки на этих санках можно съехать с ветерком.</p>
+      <p>Садись на автобус №&nbsp;31, загляни в бар «Свой ход» на рэп-баттл или испытай удачу у автомата с игрушками. Если забудешь, кому что обещал, загляни в телефон.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap" id="platforms" aria-labelledby="platformsTitle">
+  <div>
+    <h2 id="platformsTitle">Платформы</h2>
+    <p>Для одного игрока · Русский язык</p>
+    <p>Игра готовится к выпуску.</p>
+  </div>
+  <div>
+    <div class="spec">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="28" height="19" rx="2"/><path d="M16 23v5M9 28h14"/></svg>
+      <div><strong>Windows</strong><small>64-разрядная версия (x64)</small></div>
+    </div>
+    <div class="spec">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="2" width="16" height="28" rx="3"/><path d="M13 26h6"/></svg>
+      <div><strong>Android 7.0 и новее</strong><small>APK · ARM32 и ARM64</small></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <a class="inline" href="https://github.com/dousbrata" target="_blank" rel="noopener noreferrer">dousbrata на GitHub <svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M3 13 13 3M4 3H13V12"/></svg></a>
+  <a class="inline" href="credits.html">Титры и источники</a>
+  <a class="inline" href="rights.html">Права и лицензии</a>
+</div></footer>
+<dialog id="gallery" aria-label="Просмотр кадров игры">
+  <button type="button" id="close" aria-label="Закрыть">×</button>
+  <figure>
+    <img id="big" alt="">
+    <figcaption class="controls">
+      <button type="button" id="prev" aria-label="Предыдущий кадр">←</button>
+      <span class="counter" aria-live="polite"><span id="position"></span><span id="caption"></span></span>
+      <button type="button" id="next" aria-label="Следующий кадр">→</button>
+    </figcaption>
+  </figure>
+</dialog>
+<script>
+const byId=id=>document.getElementById(id);
+const modal=byId('gallery'),items=[...document.querySelectorAll('.strip a')];
+let index=0, finger=null;
+function show(i){
+  index=(i+items.length)%items.length;
+  const item=items[index],image=byId('big');
+  image.src=item.querySelector('img').src;
+  image.alt=item.querySelector('img').alt;
+  byId('position').textContent=(index+1)+' / '+items.length;
+  byId('caption').textContent=item.dataset.caption;
+}
+if(typeof modal.showModal==='function'){
+  items.forEach((item,i)=>item.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    show(i);modal.showModal();
+  }));
+  byId('close').onclick=()=>modal.close();
+  byId('prev').onclick=()=>show(index-1);
+  byId('next').onclick=()=>show(index+1);
+  modal.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight')show(index+1);
+    if(e.key==='ArrowLeft')show(index-1);
+  });
+  modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+  modal.addEventListener('touchstart',e=>{finger=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+  modal.addEventListener('touchend',e=>{
+    if(finger===null)return;
+    const dx=e.changedTouches[0].clientX-finger;
+    if(Math.abs(dx)>55)show(index+(dx<0?1:-1));
+    finger=null;
+  });
+}
+</script>
+</body>
+</html>
