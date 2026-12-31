@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://dousbrata.itch.io/mesto-est#download">Скачать бесплатно · Windows и Android</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://youtu.be/yXcbK-SA8Mk">▶ Смотреть трейлер · 30 секунд</a></strong> &nbsp; · &nbsp;
   <a href="#кадры-игры">Кадры игры</a> &nbsp; · &nbsp;
   <a href="#платформы">Платформы</a> &nbsp; · &nbsp;
@@ -52,7 +53,7 @@
 | Windows | x64 |
 | Android 7.0 и новее | APK для ARM32 и ARM64 |
 
-Игра готовится к выпуску. Ссылка на скачивание появится здесь после релиза.
+**Версия 1.0.38** · [Скачать на itch.io](https://dousbrata.itch.io/mesto-est) · [Скачать на GitHub и проверить SHA-256](https://github.com/dousbrata/mesto-est/releases/tag/v1.0.38)
 
 ## Обратная связь
 
