@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Как сообщить об ошибке
+    url: https://github.com/dousbrata/mesto-est/blob/main/SUPPORT.md
+    about: Что указать в сообщении и как скрыть спойлеры и личные данные.
